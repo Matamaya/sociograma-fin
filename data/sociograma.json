@@ -1,0 +1,27 @@
+[
+    {
+        "nombre": "prueba1",
+        "apellido": "albion",
+        "grupo": "daw1",
+        "email": "prueba@gmail.com",
+        "telefono": "",
+        "fecha_nacimiento": "2025-10-24",
+        "hora": "",
+        "color_favorito": "red",
+        "experiencia": "5",
+        "nivel_estudio": "secundaria",
+        "idiomas": [
+            "espanol"
+        ],
+        "lenguaje_fav": "",
+        "habilidades": "",
+        "estresLvl": "50",
+        "proyecto_favorito": "este mismo",
+        "fav_partner": "Kyle",
+        "sec_partner": "frank",
+        "foe_partner": "Emilio",
+        "motivo": "",
+        "rol_fav": "",
+        "fecha": "2025-10-27 00:21:03"
+    }
+]
